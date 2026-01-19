@@ -1,0 +1,9 @@
+titulo del documento
+
+este es un documento de prueba para practicar git
+
+1. Iniciar git en el proyecto
+   git init
+2. Verificar el estado del repositorio
+   git status
+3. 
