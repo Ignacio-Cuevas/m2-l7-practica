@@ -6,4 +6,14 @@ este es un documento de prueba para practicar git
    git init
 2. Verificar el estado del repositorio
    git status
-3. 
+3. Agregar archivos al repositorio
+   git add .
+4. Hacer commit de los archivos
+   git commit -m "commit inicial"
+5. Verificar el estado del repositorio
+   git status
+6. Verificar el historial de commits
+   git log
+7. Agregar un nuevo commit
+   git commit -m "commit 2"
+   
