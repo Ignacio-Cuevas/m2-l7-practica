@@ -16,4 +16,7 @@ este es un documento de prueba para practicar git
    git log
 7. Agregar un nuevo commit
    git commit -m "commit 2"
+8. Ver diferencias entre commits
+   git diff
    
+
